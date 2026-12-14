@@ -8,6 +8,7 @@ Production-grade ASP.NET Core 10 MVC locum staffing platform with ASP.NET Identi
 - **Triple-Layer Overlap Prevention:** Overlapping doctor assignments are prevented at service validation, SQLite trigger level, and concurrency race tests.
 - **Zero-PII AI Boundary:** Optional `GeminiShiftMatcher` transmits only opaque anonymized references (`c1`, `c2`...) and validates outputs strictly against sent candidates; never transmit clinician names, emails, or GMC numbers externally.
 - **Security Headers & Anti-Forgery:** Strict CSP (no inline scripts/styles), global anti-forgery POST enforcement, HttpOnly cookies, and no secret leakage (`SECURITY.md`).
+- **Human-Engineered Craftsmanship (Zero AI-Slop):** Produce intentional, top-percent senior-engineer code, UI, and documentation free of generic template clichés, padded fluff, or unverified claims.
 
 ## 3. Mandatory Verification Gates
 Before committing or claiming completion, run:
