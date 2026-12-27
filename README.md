@@ -16,10 +16,20 @@ things that have not been exercised are listed at the end.
 
 ## Contents
 
-- [Run it](#run-it) · [Configuration](#configuration) · [Who can do what](#who-can-do-what)
+- [Screenshots](#screenshots) · [Run it](#run-it) · [Configuration](#configuration) · [Who can do what](#who-can-do-what)
 - [Rules the system enforces](#rules-the-system-enforces) · [Matching](#matching) · [Security](#security)
 - [Quality gates](#quality-gates) · [Docker](#docker) · [Design decisions](#design-decisions)
 - [Project layout](#project-layout) · [Changes since the first release](#changes-since-the-first-release) · [Known limits](#known-limits)
+
+## Screenshots
+
+Captured from a fresh local `Development` run with seeded demo data (no mockups).
+
+| Bookings & bank-holiday shifts | Open shift & applicants |
+| --- | --- |
+| ![TeamLocum Bookings](docs/screenshots/bookings.webp) | ![TeamLocum Shift Details](docs/screenshots/shift-details.webp) |
+| **Doctors directory (GMC & rates)** | **Admin Database Schema Inspector** |
+| ![TeamLocum Doctors](docs/screenshots/doctors.webp) | ![TeamLocum Schema Inspector](docs/screenshots/schema-inspector.webp) |
 
 ## Run it
 
